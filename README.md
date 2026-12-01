@@ -2,7 +2,7 @@
 
 A jungle runner built in 2020 with p5.js and p5.play. A monkey runs through a scrolling jungle, collecting bananas and dodging stones.
 
-**[▶ Play it here](https://fridayrdj.github.io/Monkey-goes-happy/)**
+**[▶ Play it here](https://fridayrdj.github.io/Monkey-Goes-happy/)**
 
 ## How to play
 
